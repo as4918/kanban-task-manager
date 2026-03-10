@@ -1,50 +1,180 @@
 body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: #f1f5f9;
+}
+
+.app.dark {
   background: #0f172a;
-  font-family: Arial, Helvetica, sans-serif;
   color: white;
 }
 
+.navbar {
+  background: #6366f1;
+  color: white;
+  padding: 16px 30px;
+  font-size: 20px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+}
+
+.darkToggle {
+  background: white;
+  color: black;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
 .board {
+  padding: 30px;
+}
+
+.searchBar {
+  margin-bottom: 15px;
+}
+
+.searchBar input {
+  padding: 10px;
+  width: 260px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+}
+
+.clearBtn {
+  background: #ef4444;
+}
+
+.addTask {
+  margin-bottom: 25px;
+}
+
+input {
+  padding: 10px;
+  width: 220px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+}
+
+select {
+  padding: 10px;
+  margin-left: 10px;
+}
+
+button {
+  padding: 10px 14px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #6366f1;
+  color: white;
+  cursor: pointer;
+}
+
+.columns {
   display: flex;
   gap: 20px;
-  padding: 40px;
 }
 
 .column {
-  background: #1e293b;
+  background: white;
   padding: 20px;
   border-radius: 10px;
-  width: 250px;
-  min-height: 400px;
+  width: 33%;
+  min-height: 300px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.05);
 }
 
-.task {
-  background: #3b82f6;
-  padding: 10px;
-  margin-bottom: 10px;
-  border-radius: 6px;
-  cursor: grab;
+.dark .column {
+  background: #1e293b;
 }
-.card {
-  background: #e0e7ff;
-  padding: 12px;
-  margin-bottom: 10px;
-  border-radius: 8px;
-  cursor: grab;
-  border-left: 6px solid #6366f1;
-  transition: 0.2s;
+
+.column.todo {
+  border-top: 5px solid #ef4444;
+}
+
+.column.progress {
+  border-top: 5px solid #f59e0b;
+}
+
+.column.done {
+  border-top: 5px solid #22c55e;
 }
 
 .card {
-  background: #e0e7ff;
+  background: #eef2ff;
   padding: 12px;
-  margin-bottom: 10px;
   border-radius: 8px;
-  cursor: grab;
-  border-left: 6px solid #6366f1;
-  transition: 0.2s;
+  margin-bottom: 10px;
+  transition: all 0.25s ease;
 }
 
 .card:hover {
-  transform: scale(1.03);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.dark .card {
+  background: #334155;
+}
+
+.cardContent {
+  display: flex;
+  justify-content: space-between;
+}
+
+.deleteBtn {
+  background: red;
+  padding: 4px 8px;
+}
+
+.editBtn {
+  background: #3b82f6;
+  padding: 4px 8px;
+  margin-right: 5px;
+}
+
+.priority {
+  margin-left: 10px;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.priority.high {
+  background: #ef4444;
+  color: white;
+}
+
+.priority.medium {
+  background: #f59e0b;
+  color: white;
+}
+
+.priority.low {
+  background: #22c55e;
+  color: white;
+}
+
+.taskCount {
+  background: #e2e8f0;
+  padding: 2px 8px;
+  border-radius: 12px;
+  margin-left: 8px;
+  font-size: 12px;
+}
+
+.emptyText {
+  color: #94a3b8;
+}
+
+@media (max-width: 800px) {
+  .columns {
+    flex-direction: column;
+  }
+
+  .column {
+    width: 100%;
+  }
 }
