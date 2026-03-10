@@ -1,0 +1,50 @@
+body {
+  background: #0f172a;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+
+.board {
+  display: flex;
+  gap: 20px;
+  padding: 40px;
+}
+
+.column {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  min-height: 400px;
+}
+
+.task {
+  background: #3b82f6;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  cursor: grab;
+}
+.card {
+  background: #e0e7ff;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  cursor: grab;
+  border-left: 6px solid #6366f1;
+  transition: 0.2s;
+}
+
+.card {
+  background: #e0e7ff;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  cursor: grab;
+  border-left: 6px solid #6366f1;
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
