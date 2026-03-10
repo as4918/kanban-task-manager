@@ -1,16 +1,108 @@
-# React + Vite
+# 🚀 Kanban Task Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern **Kanban-style task management application** built using **React and Vite**.
+This app allows users to organize tasks across different stages using a drag-and-drop interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+* 📌 Create new tasks
+* 🔄 Drag and drop tasks between columns
+* ✏️ Edit existing tasks
+* ❌ Delete tasks
+* 🏷 Task priority labels (High / Medium / Low)
+* 🌙 Dark mode toggle
+* 🔎 Search tasks
+* 📊 Task counter for each column
+* 💾 Persistent storage using LocalStorage
+* 📱 Responsive layout for mobile screens
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **React**
+* **Vite**
+* **JavaScript**
+* **CSS**
+* **@hello-pangea/dnd** (Drag and Drop library)
+
+---
+
+## 📂 Project Structure
+
+kanban-board
+├── public
+├── src
+│   ├── App.jsx
+│   ├── App.css
+│   ├── main.jsx
+│   └── index.css
+├── screenshots
+│   ├── board.png
+│   ├── add-task.png
+│   ├── drag-task.png
+│   └── dark-mode.png
+├── package.json
+└── README.md
+
+---
+
+## 📸 Screenshots
+
+### Kanban Board
+
+![Board](screenshots/board.png)
+
+### Adding Task
+
+![Add Task](screenshots/add-task.png)
+
+### Drag and Drop
+
+![Drag Task](screenshots/drag-task.png)
+
+### Dark Mode
+
+![Dark Mode](screenshots/dark-mode.png)
+
+---
+
+## ▶️ Run Locally
+
+Clone the repository
+
+```
+git clone https://github.com/YOUR_USERNAME/kanban-board.git
+```
+
+Go into the project folder
+
+```
+cd kanban-board
+```
+
+Install dependencies
+
+```
+npm install
+```
+
+Start development server
+
+```
+npm run dev
+```
+
+---
+
+## 🌐 Deployment
+
+The project can be easily deployed using **Vercel**.
+
+---
+
+## 👩‍💻 Author
+
+Anushka
